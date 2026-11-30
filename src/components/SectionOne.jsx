@@ -32,12 +32,12 @@ export default function SectionOne() {
             "Happyyyy 21st Nimaaaaaaaa!!!."
             <div className="absolute -bottom-2 right-0 w-4 h-4 bg-white/10 backdrop-blur-md transform rotate-45 border-r border-b border-white/10" />
           </div>
-          <img src="/shrek.png" alt="Shrek" className="w-40 md:w-64 drop-shadow-[0_0_20px_rgba(184,181,255,0.4)]" />
+          <img src="shrek.png" alt="Shrek" className="w-40 md:w-64 drop-shadow-[0_0_20px_rgba(184,181,255,0.4)]" />
         </motion.div>
 
         {/* Donkey Floating Left */}
         <motion.img 
-          src="/donkey.png" 
+          src="donkey.png" 
           alt="Donkey" 
           className="absolute left-0 md:left-20 top-10 w-32 md:w-48 animate-float-delayed drop-shadow-2xl"
           initial={{ opacity: 0, x: -100 }}
@@ -47,7 +47,7 @@ export default function SectionOne() {
 
         {/* Donkey Floating Right */}
         <motion.img 
-          src="/donkey.png" 
+          src="donkey.png" 
           alt="Donkey" 
           className="absolute right-0 md:right-20 bottom-20 w-24 md:w-40 animate-float drop-shadow-2xl transform -scale-x-100"
           initial={{ opacity: 0, x: 100 }}

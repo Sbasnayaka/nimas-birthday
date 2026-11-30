@@ -29,7 +29,7 @@ export default function CrimeReport() {
         </div>
 
         {/* Donkey Inspector */}
-        <img src="/donkey.png" alt="Inspector Donkey" className="absolute -bottom-8 -left-8 w-24 md:w-32 transform -scale-x-100 opacity-80" />
+        <img src="donkey.png" alt="Inspector Donkey" className="absolute -bottom-8 -left-8 w-24 md:w-32 transform -scale-x-100 opacity-80" />
       </div>
     </section>
   );

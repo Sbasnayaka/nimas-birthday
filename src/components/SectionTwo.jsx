@@ -17,7 +17,7 @@ export default function SectionTwo() {
       >
         <div className="absolute inset-0 bg-gradient-to-tr from-magic-lavender to-magic-rose rounded-2xl blur-2xl opacity-40 animate-pulse" />
         <img 
-          src="/bff.jpg" 
+          src="bff.jpg" 
           alt="Nima and Sanu" 
           className="relative z-10 w-full rounded-2xl shadow-2xl border border-white/20"
         />
